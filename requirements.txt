@@ -1,0 +1,3 @@
+# Core engine is Python standard library only.
+# matplotlib is needed only to regenerate the benchmark plots.
+matplotlib>=3.6

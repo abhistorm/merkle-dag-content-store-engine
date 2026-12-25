@@ -1,0 +1,110 @@
+{
+  "corpus": {
+    "kind": "synthetic seeded text-like documents with small per-version edits",
+    "seed": 42,
+    "documents": 4,
+    "versions_per_document": 15,
+    "initial_doc_bytes": 131072,
+    "chunk_params": {
+      "min": 1024,
+      "avg": 4096,
+      "max": 16384
+    }
+  },
+  "storage": {
+    "naive_bytes": 7858896,
+    "ours_bytes": 1613373,
+    "logical_bytes": 7858896,
+    "dedup_ratio": 4.871,
+    "space_saved_pct": 79.47,
+    "unique_chunks": 289,
+    "naive_cumulative_by_version": [
+      524288,
+      1048578,
+      1573574,
+      2097887,
+      2622635,
+      3147195,
+      3671178,
+      4194999,
+      4718404,
+      5242335,
+      5765432,
+      6289060,
+      6813152,
+      7336101,
+      7858896
+    ],
+    "ours_cumulative_by_version": [
+      524288,
+      590507,
+      694747,
+      777148,
+      870862,
+      921447,
+      980011,
+      1056439,
+      1148370,
+      1227946,
+      1310213,
+      1389411,
+      1462654,
+      1539247,
+      1613373
+    ],
+    "dedup_ratio_by_version": [
+      1.0,
+      1.776,
+      2.265,
+      2.699,
+      3.012,
+      3.415,
+      3.746,
+      3.971,
+      4.109,
+      4.269,
+      4.4,
+      4.526,
+      4.658,
+      4.766,
+      4.871
+    ]
+  },
+  "proof_scaling": [
+    {
+      "file_bytes": 16384,
+      "chunks": 4,
+      "proof_hashes": 2,
+      "proof_bytes": 72
+    },
+    {
+      "file_bytes": 65536,
+      "chunks": 11,
+      "proof_hashes": 4,
+      "proof_bytes": 136
+    },
+    {
+      "file_bytes": 262144,
+      "chunks": 57,
+      "proof_hashes": 6,
+      "proof_bytes": 200
+    },
+    {
+      "file_bytes": 1048576,
+      "chunks": 195,
+      "proof_hashes": 8,
+      "proof_bytes": 264
+    },
+    {
+      "file_bytes": 4194304,
+      "chunks": 821,
+      "proof_hashes": 10,
+      "proof_bytes": 328
+    }
+  ],
+  "throughput": {
+    "put_mb_per_s": 1.09,
+    "get_mb_per_s": 484.27,
+    "files_verified_byte_exact": 60
+  }
+}
